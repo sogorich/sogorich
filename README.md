@@ -22,6 +22,8 @@ Ex-freelancer, Ex-head of an IT studio, Ex-IT mentor.
 
 ### 📇 Contacts 
 
-**Telegram**: <a href="https://t.me/sogorich/">click</a> <br/>
-**VK**: <a href="https://vk.ru/sogorich/">click</a> <br/>
+**Project 11**: <a href="https://t.me/blog_project11">click me</a>
+
+**Telegram**: <a href="https://t.me/sogorich/">click me</a> <br/>
+**VK**: <a href="https://vk.ru/sogorich/">click me</a> <br/>
 **Email**: so.gorich@inbox.ru
