@@ -5,9 +5,9 @@
 </div>
 
 ### 👨‍💻 About Me
-Enthusiastic developer.
-I write code in my free time, leaving notes on my blog.
-Currently, I am the head of a retail division.
+Enthusiastic developer. <br/>
+I write code in my free time, leaving notes on my blog.<br/>
+Currently, I am the head of a retail division.<br/>
 Ex-freelancer, Ex-head of an IT studio, Ex-IT mentor.
 
 ### 🛠️ Tech Stack
